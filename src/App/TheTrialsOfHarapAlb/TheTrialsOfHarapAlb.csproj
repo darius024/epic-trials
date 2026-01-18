@@ -1,0 +1,294 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{269CB4A6-27EF-448B-8CF7-92CB95172029}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>TheTrialsOfHarapAlb</RootNamespace>
+    <AssemblyName>TheTrialsOfHarapAlb</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="The_Trials.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="The_Trials.Designer.cs">
+      <DependentUpon>The_Trials.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="The_Trials.resx">
+      <DependentUpon>The_Trials.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Fundal_.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Harap---Alb.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AxWMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="WMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Fundal_proiect.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Trials\GameMenu\GameMenu.csproj">
+      <Project>{a1c273d5-b838-4dd1-a2f8-c89399045e43}</Project>
+      <Name>GameMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\Trials\MultiplayerMenu\App\MultiplayerMenu.csproj">
+      <Project>{5bee5f2c-3cc8-425d-8565-d48a4daa7098}</Project>
+      <Name>MultiplayerMenu</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Trailer\Trailer.csproj">
+      <Project>{bf58cbe2-9d94-4e71-9c57-7ce649e1955b}</Project>
+      <Name>Trailer</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poza\Span.mp4" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poza\Span.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Alergat.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba_10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba_11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba_12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba_13.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba_14.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba_15.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba_5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba_6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba_7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba_8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba_9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Baba22.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Casa_de_alama.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Castel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Poze\Cerb.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Poze\Cerb_1.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Poze\Cerb_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Poze\Cerb_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Poze\Cerb_4.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Poze\Cerb_5.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Cadru_casa_de_alama.mp4" />
+    <None Include="Resources\Harap-Alb_trailer.mp4" />
+    <None Include="Resources\Cap_spân.png" />
+    <None Include="Resources\Chelie_span.png" />
+    <None Include="Resources\Ciocan.png" />
+    <None Include="Resources\Gaura1.png" />
+    <None Include="Resources\Gaura2.png" />
+    <None Include="Resources\HAr_cap.png" />
+    <None Include="Resources\Jocul.jpeg" />
+    <None Include="Resources\Prindere.png" />
+    <None Include="Resources\Spanzuratoare.png" />
+    <None Include="Resources\Topor.png" />
+    <Content Include="Resources\Urs_gresit.mp4" />
+    <None Include="Resources\Stelute.png" />
+    <None Include="Resources\Salata_verde.png" />
+    <None Include="Resources\Salata_stanga.mp4" />
+    <None Include="Resources\Salata_rosie.png" />
+    <None Include="Resources\Salata_mijloc.mp4" />
+    <None Include="Resources\Salata_mai_verde.png" />
+    <None Include="Resources\Salata_dreapta.mp4" />
+    <None Include="Resources\Proba_Pasaricii.mp4" />
+    <None Include="Resources\pasarica2.mp4" />
+    <None Include="Resources\Pasarica_evadata.png" />
+    <None Include="Resources\pasarica.mp4" />
+    <None Include="Resources\Inimioara.jpg" />
+    <None Include="Resources\Inima.png" />
+    <None Include="Resources\Grajdul.mp4" />
+    <None Include="Resources\Casa_intrare.jpg" />
+    <None Include="Resources\Casa_iesire.jpg" />
+    <None Include="Resources\cal7.jpeg" />
+    <None Include="Resources\cal6.jpeg" />
+    <None Include="Resources\cal5.jpeg" />
+    <None Include="Resources\cal4.jpeg" />
+    <None Include="Resources\cal3.jpeg" />
+    <None Include="Resources\cal2.jpeg" />
+    <None Include="Resources\cal1.jpeg" />
+    <None Include="Resources\cai_fundal.jpeg" />
+    <None Include="Resources\Cadru_urs.jpg" />
+    <None Include="Resources\Cadru_gradina.mp4" />
+    <None Include="Resources\Buton_Start_.png" />
+    <None Include="Resources\Buton_Start.png" />
+    <None Include="Resources\Video\Setila.mp4" />
+    <None Include="Resources\Video\PasariLatiLungila.mp4" />
+    <None Include="Resources\Video\Ochila.mp4" />
+    <None Include="Resources\Video\Gerila.mp4" />
+    <None Include="Resources\Video\Flamanzila.mp4" />
+    <None Include="Resources\XsiO.png" />
+    <Content Include="Video\Alerg5.mp4">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Video\Alerg6.mp4">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="Video\Baba2.mp4" />
+    <None Include="Video\Baba1.mp4" />
+    <None Include="Video\Alerg4.mp4">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Video\Alerg3.mp4">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Video\Alerg2.mp4">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Video\Alerg1.mp4">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Poze\Urs.png" />
+    <None Include="Poze\Spanul.png" />
+    <None Include="Poze\Random.png" />
+    <None Include="Poze\Podul.png" />
+    <None Include="Poze\Nazdravani.png" />
+    <None Include="Poze\Grajd.png" />
+    <None Include="Poze\Evadare.png" />
+    <None Include="Poze\Diferente.png" />
+    <None Include="Poze\Cerb_6.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
