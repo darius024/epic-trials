@@ -1,100 +1,90 @@
-# The Trials of Harap-Alb 🏰⚔️
+# The Trials of Harap-Alb
 
-A collection of mini-games based on the beloved Romanian fairy tale **"Harap-Alb"** by Ion Creangă.
+An educational mini-game collection based on **"The Story of Harap-Alb"** (*Povestea lui Harap-Alb*) by Ion Creangă (1877).
 
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
-![.NET Framework](https://img.shields.io/badge/.NET_Framework-512BD4?style=flat&logo=dotnet&logoColor=white)
-![WinForms](https://img.shields.io/badge/WinForms-0078D6?style=flat&logo=windows&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+This project was originally created as a **book trailer** for a high-school project in 2021, and was later expanded into a full set of interactive mini-games. The codebase was refactored and reorganized in 2026.
 
-## 📖 About
+## Purpose
 
-This Windows Forms application brings the classic Romanian fairy tale to life through a series of interactive mini-games. Each trial represents a challenge that the hero Harap-Alb must overcome on his journey.
+The goal of this project is to help students engage with the classic Romanian fairy tale through interactive gameplay. Each mini-game represents a key scene or trial from the story, reinforcing the narrative, characters, and themes in an engaging way.
 
-### The Story
-"Harap-Alb" (meaning "White Moor") is one of Romania's most famous fairy tales, written by Ion Creangă in 1877. It follows a young prince who must complete impossible tasks with the help of magical companions to prove his worth.
+## About the Story
 
-## 🎮 Mini-Games (Trials)
+"The Story of Harap-Alb" is one of Romania's most beloved fairy tales. It follows a young prince who is tricked by a bald villain (Spânul) into becoming his servant. Throughout the story, the prince must complete seemingly impossible tasks to earn his freedom and prove his worth. Along the way, he receives help from magical companions with extraordinary abilities.
 
-| Trial | Description |
-|-------|-------------|
-| **Castle Trial** | Spot the differences puzzle |
-| **Horse Trial** | Alphabetical sorting challenge |
-| **Bridge Trial** | Sliding puzzle game |
-| **Island Trial** | Dialogue-based story choices |
-| **Bear Trial** | Math equations challenge |
-| **Deer Trial** | Memory/matching game |
-| **Running Trial** | Reflex-based challenge |
-| **Helpers Trial** | Character identification quiz |
-| **Escape Trial** | Maze navigation game |
-| **Watcher Trial** | Nature knowledge quiz |
-| **Lightning Trial** | Speed competition (2 players) |
-| **Hangman Trial** | Word guessing game (2 players) |
-| **Tic-Tac-Toe** | Classic X and O (2 players) |
-| **Weapons Trial** | Whack-a-mole style game (2 players) |
-| **Bald Man Trial** | Reaction time challenge |
+**Main Themes:**
+- Good vs. evil
+- The importance of kindness and helping others
+- Perseverance through difficult challenges
+- The consequences of breaking promises
 
-## 🛠️ Requirements
+## Mini-Games
 
-- **Windows OS** (7 or later)
-- **.NET Framework 4.7.2** or higher
-- **Visual Studio 2019/2022** (for development)
+### Single Player
 
-## 🚀 Getting Started
+| Game | Description |
+|------|-------------|
+| **Castle Trial** | A spot-the-differences puzzle. Two similar images of the Emperor's castle are displayed side by side. Find and click on all the differences between them to complete the trial. |
+| **Horse Trial** | The prince must choose the right horse from the stable. Players are shown horses with letters and must arrange them in alphabetical order by clicking them in the correct sequence. |
+| **Bridge Trial** | A sliding puzzle game representing the magical bridge. Rearrange the scrambled tiles to form the complete image by sliding pieces into the empty space. |
+| **Island Trial** | A dialogue-based story game set on the island where the prince meets Baba Cloanța (the old witch). Make choices in conversations to progress through the scene. |
+| **Bear Trial** | A math challenge set in the enchanted garden. Answer arithmetic questions correctly to help the prince gather magical lettuce while avoiding the bear. |
+| **Deer Trial** | A memory and matching game. The prince must catch the enchanted deer by matching pairs of deer images. |
+| **Running Trial** | A reflex-based challenge. React quickly to on-screen prompts as the prince races through obstacles. |
+| **Helpers Trial** | A character identification quiz. Videos of the magical helpers (Ochilă, Flămânzilă, Setilă, Gerilă, Păsări-Lăți-Lungila) are shown, and the player must correctly identify each one. |
+| **Escape Trial** | A maze navigation game. Guide the prince through the labyrinth of the Brass House (Casa de Aramă) to escape. |
+| **Watcher Trial** | A nature knowledge quiz based on the forest scenes. Answer questions about animals and nature to help the bird character. |
+| **Bald Man Trial** | A reaction time challenge. The villain Spânul appears randomly and the player must click on him as fast as possible. |
 
-### Running the Game
+### Multiplayer (2 Players)
+
+| Game | Description |
+|------|-------------|
+| **Lightning Trial** | A speed competition. Two players compete to answer questions faster than their opponent. |
+| **Hangman Trial** | Classic word guessing game. One player thinks of a word, and the other tries to guess it letter by letter before the hangman is complete. |
+| **Tic-Tac-Toe** | The classic X and O game. Two players take turns marking spaces on a 3x3 grid, trying to get three in a row. |
+| **Weapons Trial** | A whack-a-mole style game. Two players compete to hit targets that appear on screen. Player 1 uses a hammer, Player 2 uses an axe. The player with the most hits wins. |
+
+## Requirements
+
+- Windows 7 or later
+- .NET Framework 4.7.2 or higher
+- Visual Studio 2019 or 2022 (for development)
+
+## Getting Started
+
 1. Clone this repository
 2. Open `HarapAlbTrials.sln` in Visual Studio
 3. Build the solution (Ctrl+Shift+B)
 4. Run the `TheTrialsOfHarapAlb` project
 
-### Project Structure
+## Project Structure
+
 ```
-├── src/
-│   ├── App/
-│   │   ├── TheTrialsOfHarapAlb/    # Main launcher
-│   │   └── Trailer/                 # Game trailer viewer
-│   └── Trials/                      # All mini-games
-│       ├── BaldManTrial/
-│       ├── BearTrial/
-│       ├── BridgeTrial/
-│       ├── CastleTrial/
-│       ├── DeerTrial/
-│       ├── EscapeTrial/
-│       ├── GameMenu/                # Single-player menu
-│       ├── HangmanTrial/
-│       ├── HelpersTrial/
-│       ├── HorseTrial/
-│       ├── IslandTrial/
-│       ├── LightningTrial/
-│       ├── MultiplayerMenu/         # Multiplayer menu
-│       ├── RunningTrial/
-│       ├── TicTacToeTrial/
-│       ├── WatcherTrial/
-│       └── WeaponsTrial/
-└── HarapAlbTrials.sln
+src/
+├── App/
+│   ├── TheTrialsOfHarapAlb/    # Main menu and launcher
+│   └── Trailer/                 # Original book trailer video player
+└── Trials/
+    ├── GameMenu/                # Single-player game selection
+    ├── MultiplayerMenu/         # Multiplayer game selection
+    ├── BaldManTrial/
+    ├── BearTrial/
+    ├── BridgeTrial/
+    ├── CastleTrial/
+    ├── DeerTrial/
+    ├── EscapeTrial/
+    ├── HangmanTrial/
+    ├── HelpersTrial/
+    ├── HorseTrial/
+    ├── IslandTrial/
+    ├── LightningTrial/
+    ├── RunningTrial/
+    ├── TicTacToeTrial/
+    ├── WatcherTrial/
+    └── WeaponsTrial/
 ```
 
-## 🎨 Screenshots
+## Screenshots
 
 *Coming soon*
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to:
-- Report bugs
-- Suggest new features
-- Submit pull requests
-
-## 📜 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- **Ion Creangă** - Author of the original "Harap-Alb" fairy tale (1877)
-- Romanian folklore and cultural heritage
-
----
-
-*Made with ❤️ celebrating Romanian fairy tales*
