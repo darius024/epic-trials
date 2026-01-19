@@ -80,3 +80,6 @@ mono_crash.*
 
 # Cursor IDE
 .cursor/
+
+# Large media files (exceed GitHub 100MB limit)
+src/App/Trailer/Resources/Harap-Alb_trailer.mp4

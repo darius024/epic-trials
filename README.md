@@ -18,6 +18,23 @@ The goal of this project is to help students engage with the classic Romanian fa
 - Perseverance through difficult challenges
 - The consequences of breaking promises
 
+## Conference Presentations
+
+### PCID Sibiu 2021
+
+This project was presented at **PCID** (*Programare, Comunicare, Imaginație, Design*), the National Conference on Informatics for Students, organized by the Department of Mathematics and Computer Science at **Lucian Blaga University of Sibiu**, Romania.
+
+PCID brings together high-school students from across Romania to present original software applications covering topics such as software development, multimedia, game design, educational software, and more. Projects undergo a blind peer-review process, and top submissions are recognized with awards.
+
+### ICDD International Conference
+
+Following the presentation at PCID, this project was invited to participate in **ICDD** (*International Conference on Applied Informatics: Imagination, Creativity, Design, Development*), an international academic conference also organized by Lucian Blaga University of Sibiu.
+
+For ICDD, the project was presented with:
+- **Video documentation** demonstrating gameplay and features
+- **Academic paper** describing the project objectives, implementation, and educational value
+- **Poster presentation** summarizing the design and key features
+
 ## Mini-Games
 
 ### Single Player
